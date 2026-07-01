@@ -1,0 +1,193 @@
+{
+	"name": "Paint Strokes",
+	"slug": "paint-strokes",
+	"version": 1,
+	"description": "Thick glossy paint strokes sweep across the hero in slow motion. Each stroke has its own colour and gloss highlight.",
+	"dependencies": [],
+	"authorName": "@ybouane",
+	"authorUrl": "https://x.com/ybouane",
+	"tags": [
+		"paint",
+		"strokes",
+		"ribbon",
+		"glossy",
+		"premium"
+	],
+	"category": "Premium",
+	"featured": true,
+	"poster": "/images/heroes/paint-strokes.png",
+	"install": {
+		"package": "@crazygl/hero-paint-strokes"
+	},
+	"config": {
+		"managedWidth": true,
+		"innerWidth": 1100,
+		"managedHeight": true,
+		"defaultHeight": 720,
+		"styleInheritance": "none",
+		"usesCanvas": true,
+		"usesWebGL": true,
+		"pointerTracking": true,
+		"resizeTracking": true,
+		"interactive": true,
+		"supportsFontCustomization": true,
+		"interactivityModes": [
+			"pointer",
+			"none"
+		],
+		"interactivity": "pointer"
+	},
+	"customizer": {
+		"sections": [
+			{
+				"label": "Content",
+				"fields": [
+					{
+						"id": "contentType",
+						"label": "Content Type",
+						"type": "select",
+						"default": "heading",
+						"options": [
+							{
+								"label": "Heading",
+								"value": "heading"
+							},
+							{
+								"label": "Two Columns",
+								"value": "two-columns"
+							},
+							{
+								"label": "Custom",
+								"value": "custom"
+							}
+						]
+					},
+					{
+						"id": "heading",
+						"label": "Heading",
+						"type": "text",
+						"default": "In oil.",
+						"showWhen": {
+							"contentType": "heading"
+						}
+					},
+					{
+						"id": "subheading",
+						"label": "Subheading",
+						"type": "textarea",
+						"default": "Glossy paint strokes sweep across the hero in slow motion.",
+						"showWhen": {
+							"contentType": "heading"
+						}
+					},
+					{
+						"id": "column1",
+						"label": "Column 1",
+						"type": "node",
+						"default": "<h2>Brush ribbons</h2><p>Sine-curve paths with soft flat profiles.</p>",
+						"showWhen": {
+							"contentType": "two-columns"
+						}
+					},
+					{
+						"id": "column2",
+						"label": "Column 2",
+						"type": "node",
+						"default": "<h2>Specular highlights</h2><p>Each stroke catches a thin band of light.</p>",
+						"showWhen": {
+							"contentType": "two-columns"
+						}
+					},
+					{
+						"id": "content",
+						"label": "Content",
+						"type": "node",
+						"default": "<h1>In oil.</h1>",
+						"showWhen": {
+							"contentType": "custom"
+						}
+					}
+				]
+			},
+			{
+				"label": "Canvas",
+				"fields": [
+					{
+						"id": "canvasColor",
+						"label": "Canvas colour",
+						"type": "color",
+						"default": "#1a0d2a"
+					},
+					{
+						"id": "strokeA",
+						"label": "Stroke A",
+						"type": "color",
+						"default": "#ff6cd1"
+					},
+					{
+						"id": "strokeB",
+						"label": "Stroke B",
+						"type": "color",
+						"default": "#5cf2ff"
+					},
+					{
+						"id": "strokeC",
+						"label": "Stroke C",
+						"type": "color",
+						"default": "#ffd9a4"
+					},
+					{
+						"id": "strokeCount",
+						"label": "Stroke count",
+						"type": "slider",
+						"default": 6,
+						"min": 2,
+						"max": 10,
+						"step": 1
+					},
+					{
+						"id": "thickness",
+						"label": "Stroke thickness",
+						"type": "slider",
+						"default": 1,
+						"min": 0.4,
+						"max": 2.5,
+						"step": 0.05
+					},
+					{
+						"id": "speed",
+						"label": "Sweep speed",
+						"type": "slider",
+						"default": 0.4,
+						"min": 0,
+						"max": 1.5,
+						"step": 0.05
+					},
+					{
+						"id": "gloss",
+						"label": "Gloss",
+						"type": "slider",
+						"default": 1,
+						"min": 0,
+						"max": 2,
+						"step": 0.05
+					}
+				]
+			},
+			{
+				"label": "Typography",
+				"fields": [
+					{
+						"id": "headingFontFamily",
+						"label": "Heading Font",
+						"type": "font",
+						"default": "Inherit",
+						"showWhen": {
+							"contentType": "heading"
+						}
+					}
+				]
+			}
+		]
+	}
+}
